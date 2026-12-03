@@ -31,7 +31,7 @@ function AdviceContainer() {
   }, []);
 
   return (
-    <article className="w-9/10 max-w-110 h-65 bg-Blue-900 rounded-xl p-6 flex flex-col align-center text-center gap-6 relative">
+    <article className="w-9/10 max-w-110 min-h-20 bg-Blue-900 rounded-xl px-6 pt-6 pb-14 flex flex-col align-center text-center gap-6 relative">
       <AdviceNumber number={adviceNumber} />
       <AdviceText text={advice} loading={loading} error={error} />
       <AdvicePatternDivider />
